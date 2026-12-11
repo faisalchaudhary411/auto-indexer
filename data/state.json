@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-11T16:02:49Z",
+ "last_run": "2026-12-11T19:23:11Z",
  "quota": {
   "https://filedesk.site.je/": {
    "date": "2026-12-11",
@@ -19,15 +19,15 @@
   },
   "sc-domain:sukhandaily.xyz": {
    "date": "2026-12-11",
-   "used": 185
+   "used": 192
   },
   "sc-domain:taperwrap.app": {
    "date": "2026-12-11",
-   "used": 0
+   "used": 15
   },
   "sc-domain:voxcraft.site": {
    "date": "2026-12-11",
-   "used": 0
+   "used": 100
   }
  },
  "urls": {
@@ -446,9 +446,13 @@
    "verdict": "PASS"
   },
   "https://sukhandaily.xyz/about/": {
+   "checked": "2026-12-11T19:10:18Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
    "lastmod": "2026-12-10",
    "new": true,
-   "site": "sc-domain:sukhandaily.xyz"
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
   },
   "https://sukhandaily.xyz/books/": {
    "checked": "2026-12-11T15:59:31Z",
@@ -523,19 +527,31 @@
    "verdict": "NEUTRAL"
   },
   "https://sukhandaily.xyz/categories/": {
+   "checked": "2026-12-11T19:10:12Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
    "lastmod": "2026-12-10",
    "new": true,
-   "site": "sc-domain:sukhandaily.xyz"
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
   },
   "https://sukhandaily.xyz/contact/": {
+   "checked": "2026-12-11T19:10:24Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
    "lastmod": "2026-12-10",
    "new": true,
-   "site": "sc-domain:sukhandaily.xyz"
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
   },
   "https://sukhandaily.xyz/disclaimer/": {
+   "checked": "2026-12-11T19:10:43Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T14:57:05Z",
    "lastmod": "2026-12-10",
    "new": true,
-   "site": "sc-domain:sukhandaily.xyz"
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "PASS"
   },
   "https://sukhandaily.xyz/poet/ahmed-faraz/": {
    "checked": "2026-12-11T16:01:08Z",
@@ -610,9 +626,13 @@
    "verdict": "NEUTRAL"
   },
   "https://sukhandaily.xyz/poet/khalil-gibran/": {
+   "checked": "2026-12-11T19:10:05Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
    "lastmod": "2026-12-10",
    "new": true,
-   "site": "sc-domain:sukhandaily.xyz"
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
   },
   "https://sukhandaily.xyz/poet/mir-taqi-mir/": {
    "checked": "2026-12-11T16:00:29Z",
@@ -1101,9 +1121,13 @@
    "verdict": "NEUTRAL"
   },
   "https://sukhandaily.xyz/privacy/": {
+   "checked": "2026-12-11T19:10:31Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
    "lastmod": "2026-12-10",
    "new": true,
-   "site": "sc-domain:sukhandaily.xyz"
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
   },
   "https://sukhandaily.xyz/quotes/": {
    "checked": "2026-12-11T15:42:48Z",
@@ -2132,584 +2156,1048 @@
    "verdict": "NEUTRAL"
   },
   "https://sukhandaily.xyz/terms/": {
+   "checked": "2026-12-11T19:10:37Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
    "lastmod": "2026-12-10",
    "new": true,
-   "site": "sc-domain:sukhandaily.xyz"
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
   },
   "https://taperwrap.app/": {
+   "checked": "2026-12-11T19:10:51Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T09:19:45Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/11-oz-mug-sublimation-template/": {
+   "checked": "2026-12-11T19:11:36Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T09:25:46Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/15-oz-mug-sublimation-template/": {
+   "checked": "2026-12-11T19:11:42Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T13:47:21Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/16-oz-glass-can-template/": {
+   "checked": "2026-12-11T19:11:16Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T09:23:23Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/20-oz-skinny-tumbler-template/": {
+   "checked": "2026-12-11T19:10:57Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T17:50:27Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/20-oz-tapered-tumbler-template/": {
+   "checked": "2026-12-11T19:11:03Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T13:36:06Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/24-oz-cold-cup-template/": {
+   "checked": "2026-12-11T19:11:23Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T13:37:54Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/30-oz-skinny-tumbler-template/": {
+   "checked": "2026-12-11T19:11:10Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T09:21:44Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/40-oz-tumbler-template/": {
+   "checked": "2026-12-11T19:11:30Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T09:39:02Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/about/": {
+   "checked": "2026-12-11T19:12:02Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T09:32:20Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/contact/": {
+   "checked": "2026-12-11T19:12:08Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T10:34:16Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/privacy/": {
+   "checked": "2026-12-11T19:12:15Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T15:42:48Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/tapered-tumbler-template/": {
+   "checked": "2026-12-11T19:11:49Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T09:24:33Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/terms/": {
+   "checked": "2026-12-11T19:12:21Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T18:27:05Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
   },
   "https://taperwrap.app/tumbler-template-size-chart/": {
+   "checked": "2026-12-11T19:11:55Z",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-11T09:24:33Z",
    "lastmod": "2026-12-11",
    "new": true,
-   "site": "sc-domain:taperwrap.app"
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/": {
+   "checked": "2026-12-11T19:12:30Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-06T18:03:22Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/about": {
+   "checked": "2026-12-11T19:20:33Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-22T13:19:47Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/ai-video-dubbing": {
+   "checked": "2026-12-11T19:17:57Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/ai-voice-generator": {
+   "checked": "2026-12-11T19:18:03Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-10-15T19:01:49Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/audio-tools-for-youtubers": {
+   "checked": "2026-12-11T19:17:50Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-20T21:58:20Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/bengali-text-to-speech": {
+   "checked": "2026-12-11T19:17:12Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-23T16:20:14Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/best-free-text-to-speech": {
+   "checked": "2026-12-11T19:19:28Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/best-hindi-text-to-speech": {
+   "checked": "2026-12-11T19:19:21Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/best-urdu-text-to-speech": {
+   "checked": "2026-12-11T19:19:15Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog": {
+   "checked": "2026-12-11T19:20:06Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-19T14:57:03Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/blog/5-creative-ways-to-use-a-voice-changer-for-content-creation": {
+   "checked": "2026-12-11T19:22:03Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-10T06:16:49Z",
    "lastmod": "2026-08-20",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/blog/ai-text-to-speech-vs-human-voiceover-which-should-creators-use-in-2026": {
+   "checked": "2026-12-11T19:22:47Z",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-09-25T08:21:46Z",
    "lastmod": "2026-08-20",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/ai-voice-cloning-what-it-is-and-how-to-use-it-responsibly": {
+   "checked": "2026-12-11T19:22:22Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-07T10:03:32Z",
    "lastmod": "2026-08-20",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/blog/best-free-text-to-speech-tools-in-2026-how-to-actually-judge-them": {
+   "checked": "2026-12-11T19:21:05Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-10-10",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/best-free-text-to-speech-tools-in-2026-tested": {
+   "checked": "2026-12-11T19:23:00Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
    "lastmod": "2026-06-22",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/best-hindi-text-to-speech-in-2026-a-practical-shortlist-approach": {
+   "checked": "2026-12-11T19:20:52Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-10-17",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/best-urdu-text-to-speech-in-2026-what-to-listen-for": {
+   "checked": "2026-12-11T19:20:59Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
    "lastmod": "2026-10-14",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/can-you-use-ai-generated-music-in-youtube-videos-a-licensing-guide": {
+   "checked": "2026-12-11T19:22:09Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-08-20",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/how-ai-voice-cloning-works-and-how-to-use-it-responsibly": {
+   "checked": "2026-12-11T19:21:50Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-10-26T19:05:06Z",
    "lastmod": "2026-08-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/blog/how-to-add-urdu-voiceover-to-your-youtube-videos-for-free": {
+   "checked": "2026-12-11T19:22:53Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-08-20",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/how-to-convert-hindi-text-to-speech-free-ai-voices-in-2026": {
+   "checked": "2026-12-11T19:21:43Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-09-14",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/how-to-create-a-faceless-youtube-voiceover-workflow-no-mic-no-studio": {
+   "checked": "2026-12-11T19:23:06Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-09T04:30:28Z",
    "lastmod": "2026-06-20",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/blog/how-to-extract-audio-from-a-video-file-no-software-needed": {
+   "checked": "2026-12-11T19:21:56Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-08-20",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/how-to-merge-and-trim-audio-clips-without-installing-an-editor": {
+   "checked": "2026-12-11T19:22:15Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-09-25T08:15:06Z",
    "lastmod": "2026-08-20",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/blog/how-to-remove-background-noise-from-a-recording-free-no-software-install": {
+   "checked": "2026-12-11T19:22:34Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-08-20",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/how-to-transcribe-audio-to-text-for-free-step-by-step-guide": {
+   "checked": "2026-12-11T19:22:41Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-08-20",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/how-to-transcribe-urdu-or-hindi-audio-to-text-for-free": {
+   "checked": "2026-12-11T19:21:30Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-09-14",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/mp3-vs-wav-vs-flac-which-audio-format-should-you-actually-use": {
+   "checked": "2026-12-11T19:22:28Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-09-25T08:21:46Z",
    "lastmod": "2026-08-20",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/blog/multilingual-youtube-voiceover-urdu-hindi-punjabi-and-bengali-in-one-workflow": {
+   "checked": "2026-12-11T19:21:37Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-10-13T11:24:20Z",
    "lastmod": "2026-09-14",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/blog/text-to-speech-for-beginners-your-first-ai-voiceover-in-one-sitting": {
+   "checked": "2026-12-11T19:21:18Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-10-04",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/voxcraft-vs-elevenlabs-free-tier-a-straight-comparison-for-2026": {
+   "checked": "2026-12-11T19:21:11Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-10-07",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/blog/what-is-text-to-speech-a-plain-guide-for-creators": {
+   "checked": "2026-12-11T19:21:24Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
    "lastmod": "2026-10-01",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/contact": {
+   "checked": "2026-12-11T19:20:46Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-20T23:13:20Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/cookies": {
+   "checked": "2026-12-11T19:20:20Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/developers": {
+   "checked": "2026-12-11T19:20:00Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-29T12:00:59Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/free-text-to-speech": {
+   "checked": "2026-12-11T19:17:37Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/free-voice-cloning": {
+   "checked": "2026-12-11T19:18:09Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/gujarati-text-to-speech": {
+   "checked": "2026-12-11T19:18:23Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-29T10:00:58Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/hindi-speech-to-text": {
+   "checked": "2026-12-11T19:19:41Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-24T18:17:21Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/hindi-text-to-speech": {
+   "checked": "2026-12-11T19:16:59Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-06T16:37:27Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/how-to-create-youtube-voiceover": {
+   "checked": "2026-12-11T19:17:44Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-24T18:17:23Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/how-we-test": {
+   "checked": "2026-12-11T19:20:40Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-10-21T08:42:02Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/kannada-text-to-speech": {
+   "checked": "2026-12-11T19:18:36Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-23T18:05:02Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/malayalam-text-to-speech": {
+   "checked": "2026-12-11T19:18:29Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-30T22:01:36Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/marathi-text-to-speech": {
+   "checked": "2026-12-11T19:18:16Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-23T22:20:14Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/pricing": {
+   "checked": "2026-12-11T19:19:54Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-24T22:17:30Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/privacy": {
+   "checked": "2026-12-11T19:20:13Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-05T00:41:02Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/punjabi-speech-to-text": {
+   "checked": "2026-12-11T19:19:48Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-24T18:17:22Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/punjabi-text-to-speech": {
+   "checked": "2026-12-11T19:17:05Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-07T13:48:33Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/remove-noise-from-audio": {
+   "checked": "2026-12-11T19:18:43Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-10-13T08:54:20Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/studio": {
+   "checked": "2026-12-11T19:12:36Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-09T05:45:28Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tamil-text-to-speech": {
+   "checked": "2026-12-11T19:17:18Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-05T03:11:04Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/telugu-text-to-speech": {
+   "checked": "2026-12-11T19:17:24Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-07T02:03:26Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/terms": {
+   "checked": "2026-12-11T19:20:27Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-08T18:22:22Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/text-to-speech-for-beginners": {
+   "checked": "2026-12-11T19:19:02Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/text-to-speech-for-youtube": {
+   "checked": "2026-12-11T19:17:31Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-22T13:57:17Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/text-to-speech-mp3": {
+   "checked": "2026-12-11T19:18:49Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-10-15T20:46:59Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools": {
+   "checked": "2026-12-11T19:13:02Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-19T15:40:48Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/adjust-audio-volume": {
+   "checked": "2026-12-11T19:14:19Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-03T08:16:40Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/ai-music-generator": {
+   "checked": "2026-12-11T19:14:06Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-29T12:38:31Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/amr-to-mp3": {
+   "checked": "2026-12-11T19:15:48Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-10-20T03:16:03Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/audio-mixer": {
+   "checked": "2026-12-11T19:15:35Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/tools/autotune-audio": {
+   "checked": "2026-12-11T19:15:10Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/tools/bpm-key-finder": {
+   "checked": "2026-12-11T19:15:29Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-05T01:31:15Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/change-audio-speed": {
+   "checked": "2026-12-11T19:14:25Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-23T22:06:05Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/compress-audio": {
+   "checked": "2026-12-11T19:13:21Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-01T01:13:38Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/convert-audio-format": {
+   "checked": "2026-12-11T19:13:14Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-09-21T17:45:40Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/decompress-audio": {
+   "checked": "2026-12-11T19:13:27Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/tools/extract-audio-from-video": {
+   "checked": "2026-12-11T19:13:59Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/tools/fade-audio": {
+   "checked": "2026-12-11T19:14:32Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-04T15:37:54Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/loop-audio": {
+   "checked": "2026-12-11T19:14:57Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-06T10:42:27Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/m4a-to-wav": {
+   "checked": "2026-12-11T19:16:01Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-03T16:24:47Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/merge-audio-files": {
+   "checked": "2026-12-11T19:13:34Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-24T23:32:31Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/mkv-to-mp3": {
+   "checked": "2026-12-11T19:16:20Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-04T16:52:54Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/mov-to-mp3": {
+   "checked": "2026-12-11T19:16:14Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-05T02:46:15Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/normalize-audio-volume": {
+   "checked": "2026-12-11T19:14:12Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-05T20:11:30Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/ogg-to-wav": {
+   "checked": "2026-12-11T19:16:08Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-08T00:23:55Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/opus-to-mp3": {
+   "checked": "2026-12-11T19:15:42Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-04T02:11:44Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/remove-background-noise": {
+   "checked": "2026-12-11T19:13:47Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-10-21T20:32:02Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/remove-hum-from-audio": {
+   "checked": "2026-12-11T19:16:46Z",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-11-03T11:41:01Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/tools/reverse-audio": {
+   "checked": "2026-12-11T19:14:44Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-03T10:23:23Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/ringtone-maker": {
+   "checked": "2026-12-11T19:16:39Z",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-11-03T15:09:38Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/tools/simple-audio-eq": {
+   "checked": "2026-12-11T19:15:03Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-10-28T14:26:14Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/split-audio-by-silence": {
+   "checked": "2026-12-11T19:14:38Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-05T22:41:39Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/stereo-to-mono": {
+   "checked": "2026-12-11T19:14:51Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-03T11:15:33Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/tighten-vocal-layers": {
+   "checked": "2026-12-11T19:15:16Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-07T11:18:33Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/transcribe-audio-to-text": {
+   "checked": "2026-12-11T19:13:08Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-24T18:17:22Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/trim-cut-audio": {
+   "checked": "2026-12-11T19:13:40Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-23T22:02:02Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/video-audio-redub": {
+   "checked": "2026-12-11T19:15:22Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/tools/voice-changer": {
+   "checked": "2026-12-11T19:13:53Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-20T16:27:16Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/webm-to-mp3": {
+   "checked": "2026-12-11T19:16:27Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-04T03:39:43Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/whatsapp-voice-note-to-text": {
+   "checked": "2026-12-11T19:16:33Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-04T22:33:10Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/tools/wma-to-mp3": {
+   "checked": "2026-12-11T19:15:55Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-04T03:02:09Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/urdu-speech-to-text": {
+   "checked": "2026-12-11T19:19:35Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-24T18:15:21Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/urdu-text-to-speech": {
+   "checked": "2026-12-11T19:16:52Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-30T15:16:32Z",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/video-redub": {
+   "checked": "2026-12-11T19:12:49Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-27T17:06:27Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/voice-cloning": {
+   "checked": "2026-12-11T19:12:43Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-07T12:33:33Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/voices": {
+   "checked": "2026-12-11T19:12:55Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-29T13:53:31Z",
    "lastmod": "",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "PASS"
   },
   "https://voxcraft.site/voxcraft-vs-elevenlabs": {
+   "checked": "2026-12-11T19:19:08Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   },
   "https://voxcraft.site/what-is-text-to-speech": {
+   "checked": "2026-12-11T19:18:55Z",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": "",
    "lastmod": "2026-11-24",
    "new": true,
-   "site": "sc-domain:voxcraft.site"
+   "site": "sc-domain:voxcraft.site",
+   "verdict": "NEUTRAL"
   }
  }
 }

@@ -7,18 +7,18 @@
   },
   "sc-domain:sukhandaily.xyz": {
    "total": 192,
-   "indexed": 2,
-   "not_indexed": 183
+   "indexed": 3,
+   "not_indexed": 189
   },
   "sc-domain:taperwrap.app": {
    "total": 15,
-   "indexed": 0,
-   "not_indexed": 0
+   "indexed": 14,
+   "not_indexed": 1
   },
   "sc-domain:voxcraft.site": {
    "total": 100,
-   "indexed": 0,
-   "not_indexed": 0
+   "indexed": 68,
+   "not_indexed": 32
   }
  }
 }
