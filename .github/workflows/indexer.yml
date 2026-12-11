@@ -23,9 +23,6 @@ jobs:
   index:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -65,7 +62,14 @@ jobs:
         with:
           path: site
 
+  deploy:
+    needs: index
+    if: always() && needs.index.result != 'skipped'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - name: Publish dashboard
         id: deploy
-        if: always()
         uses: actions/deploy-pages@v4
