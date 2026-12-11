@@ -39,6 +39,7 @@ jobs:
 
       - name: Run indexer
         env:
+          GSC_OAUTH: ${{ secrets.GSC_OAUTH }}
           GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
           SITES: ${{ github.event.inputs.sites }}

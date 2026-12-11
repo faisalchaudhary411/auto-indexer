@@ -28,6 +28,7 @@ from urllib.parse import quote, urlparse
 import requests
 from google.auth.transport.requests import AuthorizedSession
 from google.oauth2 import service_account
+from google.oauth2.credentials import Credentials
 
 # ---------------- settings (override with env vars) ----------------
 SCOPES = ["https://www.googleapis.com/auth/webmasters"]
@@ -230,10 +231,21 @@ def indexnow_submit(host, urls):
 
 # ---------------- main ----------------
 def main():
+    oauth = os.getenv("GSC_OAUTH", "").strip()
     raw = os.getenv("GSC_SERVICE_ACCOUNT", "").strip()
-    if not raw:
-        sys.exit("Missing GSC_SERVICE_ACCOUNT secret (the service-account JSON).")
-    creds = service_account.Credentials.from_service_account_info(json.loads(raw), scopes=SCOPES)
+    if oauth:
+        # Your own Google account (made by get_token.py) — preferred.
+        o = json.loads(oauth)
+        creds = Credentials(None, refresh_token=o["refresh_token"],
+                            token_uri="https://oauth2.googleapis.com/token",
+                            client_id=o["client_id"], client_secret=o["client_secret"],
+                            scopes=SCOPES)
+        log("Auth: your Google account (GSC_OAUTH)")
+    elif raw:
+        creds = service_account.Credentials.from_service_account_info(json.loads(raw), scopes=SCOPES)
+        log("Auth: service account (GSC_SERVICE_ACCOUNT)")
+    else:
+        sys.exit("Missing GSC_OAUTH secret. Run get_token.py in Termux to create it.")
     s = AuthorizedSession(creds)
 
     state = load_state()
