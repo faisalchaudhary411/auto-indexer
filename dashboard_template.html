@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Index Watch</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23157a5b'/%3E%3Cpath d='M9 17l5 5 9-11' stroke='white' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f4f5f1;--surface:#ffffff;--surface-2:#eef0ea;--ink:#16201b;--ink-2:#4d5a52;--ink-3:#7b867f;
+  --line:#dfe3da;--accent:#157a5b;--accent-ink:#ffffff;--ok:#1d8a5f;--warn:#c27a10;--bad:#c2412d;--muted:#a7b0a9;
+  --ok-soft:#e1f2e9;--warn-soft:#fbefd9;--bad-soft:#f9e3df;--muted-soft:#eceee9;
+  --shadow:0 1px 2px rgba(20,30,25,.06),0 4px 16px rgba(20,30,25,.05);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1412;--surface:#171e1b;--surface-2:#1f2824;--ink:#e8eee9;--ink-2:#aab6ae;--ink-3:#7c8a81;
+  --line:#2a3530;--accent:#3cc492;--accent-ink:#06170f;--ok:#3cc492;--warn:#e6a23c;--bad:#ef7a63;--muted:#56625b;
+  --ok-soft:#173327;--warn-soft:#3a2c12;--bad-soft:#3d1f19;--muted-soft:#232c28;--shadow:none;}}
+:root[data-theme="dark"]{
+  --bg:#0f1412;--surface:#171e1b;--surface-2:#1f2824;--ink:#e8eee9;--ink-2:#aab6ae;--ink-3:#7c8a81;
+  --line:#2a3530;--accent:#3cc492;--accent-ink:#06170f;--ok:#3cc492;--warn:#e6a23c;--bad:#ef7a63;--muted:#56625b;
+  --ok-soft:#173327;--warn-soft:#3a2c12;--bad-soft:#3d1f19;--muted-soft:#232c28;--shadow:none;}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:10px;height:56px}
+.logo{width:28px;height:28px;border-radius:8px;background:var(--accent);display:grid;place-items:center;flex:none}
+.logo svg{width:16px;height:16px}
+.title{font-weight:700;letter-spacing:-.01em;font-size:17px}
+.sub{color:var(--ink-3);font-size:12.5px}
+.spacer{flex:1}
+.btn{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;
+  padding:8px 12px;font:600 13.5px/1 inherit;text-decoration:none;display:inline-flex;align-items:center;gap:6px;cursor:pointer;white-space:nowrap}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.icon{padding:8px;width:36px;justify-content:center}
+.btn:active{transform:translateY(1px)}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin:28px 0 10px;font-weight:700}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+@media(min-width:720px){.kpis{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.kpi{padding:14px}
+.kpi .v{font-size:28px;font-weight:750;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{color:var(--ink-2);font-size:13px;margin-top:2px}
+.kpi .d{font-size:12px;color:var(--ink-3);margin-top:6px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.chart{padding:14px 14px 8px}
+.chart svg{width:100%;height:180px;display:block}
+.legend{display:flex;gap:14px;font-size:12.5px;color:var(--ink-2);flex-wrap:wrap}
+.sites{display:grid;gap:10px}
+@media(min-width:720px){.sites{grid-template-columns:1fr 1fr}}
+.site{padding:14px;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
+.site.active{outline:2px solid var(--accent);outline-offset:-1px}
+.site-top{display:flex;align-items:baseline;gap:8px}
+.site-name{font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0}
+.pct{font-weight:750;font-variant-numeric:tabular-nums}
+.stack{display:flex;height:8px;border-radius:99px;overflow:hidden;background:var(--muted-soft);margin:10px 0 8px}
+.stack i{display:block;height:100%}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;color:var(--ink-2)}
+.meta b{font-weight:650;color:var(--ink);font-variant-numeric:tabular-nums}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 10px;padding:0 16px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{border:1px solid var(--line);background:var(--surface);border-radius:99px;padding:7px 12px;font:600 13px/1 inherit;
+  color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tab .n{opacity:.7;margin-left:4px;font-variant-numeric:tabular-nums}
+input[type=search],select{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  border-radius:10px;padding:9px 11px;min-width:0}
+input[type=search]{flex:1 1 180px}
+select{flex:0 1 auto;max-width:100%}
+.list{overflow:hidden}
+.row{display:flex;gap:10px;align-items:center;padding:12px 14px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row .main{flex:1;min-width:0}
+.path{font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block;text-decoration:none}
+.host{font-size:12px;color:var(--ink-3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}
+.badge{font-size:11.5px;font-weight:650;padding:3px 8px;border-radius:99px;white-space:nowrap}
+.b-ok{background:var(--ok-soft);color:var(--ok)}.b-bad{background:var(--bad-soft);color:var(--bad)}
+.b-warn{background:var(--warn-soft);color:var(--warn)}.b-mut{background:var(--muted-soft);color:var(--ink-2)}
+.small{font-size:12px;color:var(--ink-3)}
+.actions{display:flex;flex-direction:column;gap:6px;flex:none}
+.req.done{background:var(--ok-soft);border-color:transparent;color:var(--ok)}
+.empty{padding:28px 14px;text-align:center;color:var(--ink-3)}
+.more{display:flex;justify-content:center;padding:12px}
+.note{font-size:13px;color:var(--ink-2);padding:12px 14px;border-radius:12px;background:var(--surface-2);margin-top:10px}
+.reasons{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.reason{font:600 12px/1 inherit;padding:6px 10px;border-radius:99px;border:1px dashed var(--line);background:transparent;color:var(--ink-2);cursor:pointer}
+.reason[aria-pressed="true"]{border-style:solid;border-color:var(--bad);color:var(--bad);background:var(--bad-soft)}
+footer{color:var(--ink-3);font-size:12px;text-align:center;padding:28px 0 36px}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="logo"><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div><div class="title">Index Watch</div><div class="sub" id="lastRun"></div></div>
+  <div class="spacer"></div>
+  <a class="btn primary" id="runBtn" target="_blank" rel="noopener">Run now</a>
+  <button class="btn icon" id="themeBtn" aria-label="Toggle theme">◐</button>
+</div></header>
+
+<main class="wrap">
+  <section class="kpis" id="kpis"></section>
+
+  <h2>Trend</h2>
+  <div class="card chart">
+    <div class="legend">
+      <span><span class="dot" style="background:var(--ok)"></span>Indexed</span>
+      <span><span class="dot" style="background:var(--bad)"></span>Not indexed</span>
+      <span><span class="dot" style="background:var(--muted)"></span>Total pages</span>
+    </div>
+    <svg id="chart" role="img" aria-label="Indexed pages over time"></svg>
+  </div>
+
+  <h2>Sites</h2>
+  <div class="sites" id="sites"></div>
+
+  <h2 id="pagesH">Pages</h2>
+  <div class="tabs" id="tabs"></div>
+  <div class="toolbar">
+    <input type="search" id="q" placeholder="Search URL…" autocomplete="off">
+    <select id="siteSel"></select>
+  </div>
+  <div class="reasons" id="reasons"></div>
+  <div class="card list" id="list"></div>
+  <div class="more"><button class="btn" id="moreBtn" hidden>Show more</button></div>
+  <div class="note"><b>Request</b> opens Google's URL Inspection for that page. Press <b>Request indexing</b> there.
+    Google allows about 10 manual requests per property a day, so start with your most important pages.
+    Pages you've requested are marked here for 7 days, on this device.</div>
+</main>
+<footer>Updated automatically after each daily run · data from the Search Console API &amp; IndexNow</footer>
+
+<script id="data" type="application/json">/*__DATA__*/null</script>
+<script>
+(function(){
+const D = JSON.parse(document.getElementById('data').textContent) || {sites:{},rows:[],history:{},quota:{}};
+const $ = s => document.querySelector(s);
+const fmt = n => Number(n||0).toLocaleString('en-US');
+const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = {get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},
+               set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+// theme
+const root=document.documentElement; const savedTheme=store.get('iw-theme',null);
+if(savedTheme) root.dataset.theme=savedTheme;
+$('#themeBtn').onclick=()=>{const dark=root.dataset.theme? root.dataset.theme==='dark' : matchMedia('(prefers-color-scheme:dark)').matches;
+  root.dataset.theme=dark?'light':'dark'; store.set('iw-theme',root.dataset.theme); drawChart();};
+
+// header
+const ago = iso => { if(!iso) return 'never'; const m=(Date.now()-Date.parse(iso))/60000;
+  if(m<60) return Math.max(1,Math.round(m))+' min ago'; if(m<1440) return Math.round(m/60)+' h ago'; return Math.round(m/1440)+' d ago'; };
+$('#lastRun').textContent = 'Last run ' + ago(D.last_run);
+if(D.actions_url) $('#runBtn').href = D.actions_url; else $('#runBtn').hidden = true;
+
+// requested marks (7 days)
+const today = new Date().toISOString().slice(0,10);
+let req = store.get('iw-req',{}); const cutoff = Date.now()-7*864e5;
+for(const k in req) if(Date.parse(req[k])<cutoff) delete req[k];
+store.set('iw-req',req);
+const reqToday = () => Object.values(req).filter(d=>d===today).length;
+
+// KPIs
+const tot = {total:0,indexed:0,not_indexed:0,unchecked:0,error:0,indexnow_today:0};
+for(const s of Object.values(D.sites)) for(const k in tot) tot[k]+=s[k]||0;
+function renderKpis(){
+  const pct = tot.total? Math.round(tot.indexed/tot.total*100):0;
+  const hd = Object.keys(D.history).sort(); let delta='';
+  if(hd.length>1){const prev=D.history[hd[hd.length-2]]; let p=0; for(const s of Object.values(prev)) p+=s.indexed||0;
+    const d=tot.indexed-p; delta = (d>=0?'+':'')+fmt(d)+' since last run';}
+  $('#kpis').innerHTML = [
+    ['Indexed on Google', fmt(tot.indexed), pct+'% of '+fmt(tot.total)+' pages'+(delta?' · '+delta:''), 'var(--ok)'],
+    ['Not indexed', fmt(tot.not_indexed), 'need attention', 'var(--bad)'],
+    ['Not checked yet', fmt(tot.unchecked + tot.error), 'checked automatically over the next runs', 'var(--muted)'],
+    ['Sent to Bing & co. today', fmt(tot.indexnow_today), 'You requested '+reqToday()+' on Google today', 'var(--accent)'],
+  ].map(([l,v,d,c])=>`<div class="card kpi"><div class="v">${v}</div><div class="l"><span class="dot" style="background:${c}"></span>${l}</div><div class="d">${esc(d)}</div></div>`).join('');
+}
+renderKpis();
+
+// chart
+function drawChart(){
+  const svg=$('#chart'); const days=Object.keys(D.history).sort();
+  const W=svg.clientWidth||600, H=180, pl=40, pr=8, pt=10, pb=22;
+  if(days.length<1){svg.innerHTML='';return;}
+  const pts = days.map(d=>{let t=0,i=0,n=0; for(const s of Object.values(D.history[d])){t+=s.total||0;i+=s.indexed||0;n+=s.not_indexed||0} return {d,t,i,n}});
+  const max = Math.max(1,...pts.map(p=>p.t)); const nice = Math.pow(10,Math.floor(Math.log10(max))); const top=Math.ceil(max/nice)*nice;
+  const x = k => pts.length===1? pl+(W-pl-pr)/2 : pl + k*(W-pl-pr)/(pts.length-1);
+  const y = v => pt + (H-pt-pb)*(1-v/top);
+  const cs = getComputedStyle(document.documentElement);
+  const col = n => cs.getPropertyValue(n).trim();
+  const line=(key,c,w)=>{ if(pts.length===1) return `<circle cx="${x(0)}" cy="${y(pts[0][key])}" r="4" fill="${c}"/>`;
+    return `<polyline fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" points="${pts.map((p,k)=>x(k)+','+y(p[key])).join(' ')}"/>`;};
+  let g='';
+  for(let k=0;k<=4;k++){const v=top*k/4, yy=y(v);
+    g+=`<line x1="${pl}" x2="${W-pr}" y1="${yy}" y2="${yy}" stroke="${col('--line')}" stroke-width="1"/>`+
+       `<text x="${pl-6}" y="${yy+4}" text-anchor="end" font-size="11" fill="${col('--ink-3')}">${fmt(v)}</text>`;}
+  const lbl=[0,pts.length-1].filter((v,i,a)=>a.indexOf(v)===i);
+  for(const k of lbl) g+=`<text x="${x(k)}" y="${H-4}" text-anchor="${pts.length===1?'middle':k===0?'start':'end'}" font-size="11" fill="${col('--ink-3')}">${pts[k].d.slice(5)}</text>`;
+  g+=line('t',col('--muted'),1.5)+line('n',col('--bad'),2)+line('i',col('--ok'),2.5);
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.innerHTML=g;
+}
+drawChart(); addEventListener('resize',drawChart);
+
+// sites
+const siteNames = Object.keys(D.sites).sort((a,b)=>D.sites[b].total-D.sites[a].total);
+const nice = s => s.replace('sc-domain:','').replace(/^https?:\/\//,'').replace(/\/$/,'');
+let F = {site: store.get('iw-site','all'), status: 'not_indexed', q:'', reason:''};
+if(F.site!=='all' && !D.sites[F.site]) F.site='all';
+function renderSites(){
+  if(!siteNames.length){$('#sites').innerHTML='<div class="card empty">No data yet. Run the workflow once.</div>';return;}
+  $('#sites').innerHTML = siteNames.map(n=>{const s=D.sites[n], t=s.total||1, pct=Math.round(s.indexed/t*100);
+    const w=k=>(s[k]/t*100).toFixed(2)+'%'; const q=D.quota[n]||0;
+    return `<button class="card site${F.site===n?' active':''}" data-site="${esc(n)}">
+      <div class="site-top"><span class="site-name">${esc(nice(n))}</span><span class="pct" style="color:${pct>=80?'var(--ok)':pct>=50?'var(--warn)':'var(--bad)'}">${pct}%</span></div>
+      <div class="stack"><i style="width:${w('indexed')};background:var(--ok)"></i><i style="width:${w('not_indexed')};background:var(--bad)"></i></div>
+      <div class="meta"><span><b>${fmt(s.indexed)}</b> indexed</span><span><b>${fmt(s.not_indexed)}</b> not</span><span><b>${fmt(s.unchecked+s.error)}</b> unchecked</span>
+      <span>quota <b>${fmt(q)}</b>/${fmt(D.quota_max)}</span><span>IndexNow <b>${fmt(s.indexnow_today)}</b></span></div></button>`}).join('');
+  document.querySelectorAll('.site').forEach(b=>b.onclick=()=>{F.site = F.site===b.dataset.site?'all':b.dataset.site; F.reason='';
+    store.set('iw-site',F.site); renderSites(); renderAll(); $('#pagesH').scrollIntoView({behavior:'smooth'});});
+}
+
+// pages
+const ST = {not_indexed:['Not indexed','b-bad'], indexed:['Indexed','b-ok'], unchecked:['Not checked','b-mut'], error:['Error','b-warn']};
+$('#siteSel').innerHTML = '<option value="all">All sites</option>'+siteNames.map(n=>`<option value="${esc(n)}">${esc(nice(n))}</option>`).join('');
+$('#siteSel').onchange = e=>{F.site=e.target.value; F.reason=''; store.set('iw-site',F.site); renderSites(); renderAll();};
+let qT; $('#q').oninput = e=>{clearTimeout(qT); qT=setTimeout(()=>{F.q=e.target.value.trim().toLowerCase(); renderList(true)},150)};
+const bySite = () => D.rows.filter(r=>F.site==='all'||r[1]===F.site);
+function renderTabs(){
+  const rows=bySite(); const c={all:rows.length}; for(const r of rows) c[r[2]]=(c[r[2]]||0)+1;
+  const tabs=[['not_indexed','Not indexed'],['unchecked','Not checked'],['indexed','Indexed'],['error','Errors'],['all','All']].filter(([k])=>k==='all'||k==='not_indexed'||c[k]);
+  $('#tabs').innerHTML = tabs.map(([k,l])=>`<button class="tab" aria-pressed="${F.status===k}" data-k="${k}">${l}<span class="n">${fmt(c[k]||0)}</span></button>`).join('');
+  document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{F.status=b.dataset.k; F.reason=''; renderTabs(); renderReasons(); renderList(true);});
+}
+function renderReasons(){
+  if(F.status!=='not_indexed'){$('#reasons').innerHTML='';return;}
+  const c={}; for(const r of bySite()) if(r[2]==='not_indexed'){const k=r[3]||'Unknown'; c[k]=(c[k]||0)+1;}
+  const ks=Object.keys(c).sort((a,b)=>c[b]-c[a]);
+  $('#reasons').innerHTML = ks.length>1? ks.map(k=>`<button class="reason" aria-pressed="${F.reason===k}" data-r="${esc(k)}">${esc(k)} · ${fmt(c[k])}</button>`).join(''):'';
+  document.querySelectorAll('.reason').forEach(b=>b.onclick=()=>{F.reason=F.reason===b.dataset.r?'':b.dataset.r; renderReasons(); renderList(true);});
+}
+let shown=0, cur=[]; const PAGE=25;
+function gscLink(site,url){return 'https://search.google.com/search-console/inspect?resource_id='+encodeURIComponent(site)+'&id='+encodeURIComponent(url);}
+function rowHtml(r){
+  const [u,site,st,cov,checked,crawl,inow]=r; let path=u; try{const p=new URL(u); path=(p.pathname+p.search)||'/';}catch(e){}
+  const host=(()=>{try{return new URL(u).hostname}catch(e){return ''}})();
+  const done=req[u]; const [sl,sc]=ST[st];
+  const showReason = cov && st!=='indexed' ? `<span class="badge ${st==='error'?'b-warn':'b-mut'}">${esc(cov)}</span>`:'';
+  const bits=[crawl?'crawled '+crawl:'never crawled', inow?'IndexNow '+inow:''].filter(Boolean).join(' · ');
+  return `<div class="row"><div class="main">
+    <a class="path" href="${esc(u)}" target="_blank" rel="noopener">${esc(path)}</a>
+    <div class="host">${esc(host)}</div>
+    <div class="tags"><span class="badge ${sc}">${sl}</span>${showReason}<span class="small">${esc(st==='unchecked'?'queued':bits)}</span></div></div>
+    <div class="actions">${st==='indexed'?`<a class="btn" href="${esc(gscLink(site,u))}" target="_blank" rel="noopener">Inspect</a>`:
+      `<a class="btn req${done?' done':''}" data-u="${esc(u)}" href="${esc(gscLink(site,u))}" target="_blank" rel="noopener">${done?'✓ '+(done===today?'Today':done.slice(5)):'Request'}</a>`}</div></div>`;
+}
+function renderList(reset){
+  if(reset){ cur = bySite().filter(r=>(F.status==='all'||r[2]===F.status)&&(!F.reason||(r[3]||'Unknown')===F.reason)&&(!F.q||r[0].toLowerCase().includes(F.q)));
+    // requested ones sink to the bottom so the to-do stays on top
+    if(F.status==='not_indexed') cur.sort((a,b)=>(!!req[a[0]])-(!!req[b[0]]));
+    shown=0; $('#list').innerHTML=''; }
+  if(!cur.length){$('#list').innerHTML=`<div class="empty">${F.status==='not_indexed'&&!F.q?'Nothing waiting. Every checked page is indexed. 🎉':'No pages match.'}</div>`;$('#moreBtn').hidden=true;return;}
+  $('#list').insertAdjacentHTML('beforeend', cur.slice(shown,shown+PAGE).map(rowHtml).join(''));
+  shown=Math.min(cur.length,shown+PAGE);
+  $('#moreBtn').hidden = shown>=cur.length; $('#moreBtn').textContent=`Show more (${fmt(cur.length-shown)} left)`;
+}
+$('#moreBtn').onclick=()=>renderList(false);
+$('#list').addEventListener('click',e=>{const a=e.target.closest('.req'); if(!a) return;
+  req[a.dataset.u]=today; store.set('iw-req',req); a.classList.add('done'); a.textContent='✓ Today'; renderKpis();});
+function renderAll(){ $('#siteSel').value=F.site; renderTabs(); renderReasons(); renderList(true); }
+renderSites(); renderAll();
+})();
+</script>
+</body>
+</html>
