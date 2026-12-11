@@ -1,5 +1,2715 @@
 {
- "last_run": "2026-12-11T15:35:24Z",
- "quota": {},
- "urls": {}
+ "last_run": "2026-12-11T16:02:49Z",
+ "quota": {
+  "https://filedesk.site.je/": {
+   "date": "2026-12-11",
+   "used": 0
+  },
+  "https://hissabkitab.site.je/": {
+   "date": "2026-12-11",
+   "used": 0
+  },
+  "https://tayari.site.je/": {
+   "date": "2026-12-11",
+   "used": 0
+  },
+  "sc-domain:qalamstudio.xyz": {
+   "date": "2026-12-11",
+   "used": 45
+  },
+  "sc-domain:sukhandaily.xyz": {
+   "date": "2026-12-11",
+   "used": 185
+  },
+  "sc-domain:taperwrap.app": {
+   "date": "2026-12-11",
+   "used": 0
+  },
+  "sc-domain:voxcraft.site": {
+   "date": "2026-12-11",
+   "used": 0
+  }
+ },
+ "urls": {
+  "https://qalamstudio.xyz/": {
+   "checked": "2026-12-11T15:37:47Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-30T07:05:24Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/about": {
+   "checked": "2026-12-11T15:38:59Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-06T06:20:53Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog": {
+   "checked": "2026-12-11T15:38:46Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-01T03:05:25Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_001": {
+   "checked": "2026-12-11T15:39:25Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-14T02:26:34Z",
+   "lastmod": "2026-01-05",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_002": {
+   "checked": "2026-12-11T15:39:32Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T11:33:43Z",
+   "lastmod": "2026-01-12",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_003": {
+   "checked": "2026-12-11T15:39:38Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:11:01Z",
+   "lastmod": "2026-01-18",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_004": {
+   "checked": "2026-12-11T15:39:45Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:02:06Z",
+   "lastmod": "2026-01-28",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_005": {
+   "checked": "2026-12-11T15:39:51Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T12:20:26Z",
+   "lastmod": "2026-02-03",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_006": {
+   "checked": "2026-12-11T15:39:58Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T13:09:19Z",
+   "lastmod": "2026-02-10",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_007": {
+   "checked": "2026-12-11T15:40:04Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:48:42Z",
+   "lastmod": "2026-02-17",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_008": {
+   "checked": "2026-12-11T15:40:11Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:57:35Z",
+   "lastmod": "2026-02-25",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_009": {
+   "checked": "2026-12-11T15:40:17Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T13:59:52Z",
+   "lastmod": "2026-03-02",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_010": {
+   "checked": "2026-12-11T15:40:24Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:22:03Z",
+   "lastmod": "2026-03-08",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_011": {
+   "checked": "2026-12-11T15:40:30Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:44:14Z",
+   "lastmod": "2026-03-15",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_012": {
+   "checked": "2026-12-11T15:40:37Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T12:29:17Z",
+   "lastmod": "2026-03-22",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_013": {
+   "checked": "2026-12-11T15:40:43Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-14T02:40:14Z",
+   "lastmod": "2026-03-29",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_014": {
+   "checked": "2026-12-11T15:40:50Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:30:55Z",
+   "lastmod": "2026-04-04",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_015": {
+   "checked": "2026-12-11T15:40:56Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:13:14Z",
+   "lastmod": "2026-04-11",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_016": {
+   "checked": "2026-12-11T15:41:03Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T11:03:34Z",
+   "lastmod": "2026-04-18",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_017": {
+   "checked": "2026-12-11T15:41:09Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:17:39Z",
+   "lastmod": "2026-04-25",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_018": {
+   "checked": "2026-12-11T15:41:16Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-06T07:35:55Z",
+   "lastmod": "2026-05-02",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_019": {
+   "checked": "2026-12-11T15:41:22Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-06T05:05:53Z",
+   "lastmod": "2026-05-09",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_020": {
+   "checked": "2026-12-11T15:41:29Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:26:30Z",
+   "lastmod": "2026-05-16",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_021": {
+   "checked": "2026-12-11T15:41:35Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T10:33:37Z",
+   "lastmod": "2026-05-23",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_022": {
+   "checked": "2026-12-11T15:41:42Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:53:10Z",
+   "lastmod": "2026-05-30",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_023": {
+   "checked": "2026-12-11T15:41:48Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T12:51:36Z",
+   "lastmod": "2026-06-06",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_024": {
+   "checked": "2026-12-11T15:41:55Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-06-13",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://qalamstudio.xyz/blog/post_025": {
+   "checked": "2026-12-11T15:42:01Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T11:49:19Z",
+   "lastmod": "2026-06-20",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_026": {
+   "checked": "2026-12-11T15:42:08Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T12:36:03Z",
+   "lastmod": "2026-06-27",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_027": {
+   "checked": "2026-12-11T15:42:14Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-07-04",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://qalamstudio.xyz/blog/post_028": {
+   "checked": "2026-12-11T15:42:21Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:06:33Z",
+   "lastmod": "2026-07-11",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_029": {
+   "checked": "2026-12-11T15:42:27Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:39:51Z",
+   "lastmod": "2026-07-18",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/blog/post_030": {
+   "checked": "2026-12-11T15:42:34Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-15T14:04:20Z",
+   "lastmod": "2026-08-03",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/contact": {
+   "checked": "2026-12-11T15:39:06Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-06T01:05:50Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/freelancer": {
+   "checked": "2026-12-11T15:38:00Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-01T08:49:21Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/privacy": {
+   "checked": "2026-12-11T15:39:12Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-29T09:03:51Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/proofread": {
+   "checked": "2026-12-11T15:38:13Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-01T07:34:21Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/request-pro": {
+   "checked": "2026-12-11T15:38:53Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-01T04:20:30Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/resume": {
+   "checked": "2026-12-11T15:38:26Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-01T10:04:29Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/script-timing": {
+   "checked": "2026-12-11T15:38:40Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-28T21:36:02Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/subtitles": {
+   "checked": "2026-12-11T15:38:07Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-29T10:18:50Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/terms": {
+   "checked": "2026-12-11T15:39:19Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-28T19:06:01Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/urdu-writer": {
+   "checked": "2026-12-11T15:37:54Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-30T00:18:28Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/whatsapp-replies": {
+   "checked": "2026-12-11T15:38:33Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-03T14:12:17Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://qalamstudio.xyz/youtube-seo": {
+   "checked": "2026-12-11T15:38:20Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-29T23:03:26Z",
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:qalamstudio.xyz",
+   "verdict": "PASS"
+  },
+  "https://sukhandaily.xyz/": {
+   "checked": "2026-12-11T15:42:41Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T09:55:37Z",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "PASS"
+  },
+  "https://sukhandaily.xyz/about/": {
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz"
+  },
+  "https://sukhandaily.xyz/books/": {
+   "checked": "2026-12-11T15:59:31Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/books/english-classics/": {
+   "checked": "2026-12-11T16:00:10Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/books/islamic-reading/": {
+   "checked": "2026-12-11T15:59:50Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/books/kids-stories/": {
+   "checked": "2026-12-11T16:00:03Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/books/self-growth/": {
+   "checked": "2026-12-11T15:59:57Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/books/urdu-classics/": {
+   "checked": "2026-12-11T15:59:37Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/books/urdu-novels/": {
+   "checked": "2026-12-11T15:59:44Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/books/world-poetry/": {
+   "checked": "2026-12-11T16:00:16Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/categories/": {
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz"
+  },
+  "https://sukhandaily.xyz/contact/": {
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz"
+  },
+  "https://sukhandaily.xyz/disclaimer/": {
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz"
+  },
+  "https://sukhandaily.xyz/poet/ahmed-faraz/": {
+   "checked": "2026-12-11T16:01:08Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/ali-zaryoun/": {
+   "checked": "2026-12-11T16:02:00Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/allama-iqbal/": {
+   "checked": "2026-12-11T16:00:49Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/bahadur-shah-zafar/": {
+   "checked": "2026-12-11T16:00:42Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/faiz-ahmed-faiz/": {
+   "checked": "2026-12-11T16:00:55Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/habib-jalib/": {
+   "checked": "2026-12-11T16:01:21Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/jaun-elia/": {
+   "checked": "2026-12-11T16:01:02Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/john-keats/": {
+   "checked": "2026-12-11T16:02:26Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/khalil-gibran/": {
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz"
+  },
+  "https://sukhandaily.xyz/poet/mir-taqi-mir/": {
+   "checked": "2026-12-11T16:00:29Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/mirza-ghalib/": {
+   "checked": "2026-12-11T16:00:36Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/mohsin-naqvi/": {
+   "checked": "2026-12-11T16:01:40Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/munir-niazi/": {
+   "checked": "2026-12-11T16:01:34Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/nasir-kazmi/": {
+   "checked": "2026-12-11T16:01:28Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/parveen-shakir/": {
+   "checked": "2026-12-11T16:01:15Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/robert-frost/": {
+   "checked": "2026-12-11T16:02:32Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/rumi/": {
+   "checked": "2026-12-11T16:02:39Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/sahir-ludhianvi/": {
+   "checked": "2026-12-11T16:01:47Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/tehzeeb-hafi/": {
+   "checked": "2026-12-11T16:01:53Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/wasi-shah/": {
+   "checked": "2026-12-11T16:02:06Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/william-shakespeare/": {
+   "checked": "2026-12-11T16:02:13Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poet/william-wordsworth/": {
+   "checked": "2026-12-11T16:02:19Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/": {
+   "checked": "2026-12-11T15:47:53Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-11T14:58:17Z",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "PASS"
+  },
+  "https://sukhandaily.xyz/poetry/barish/": {
+   "checked": "2026-12-11T15:49:37Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/behan-bhai/": {
+   "checked": "2026-12-11T15:50:16Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/bewafai/": {
+   "checked": "2026-12-11T15:51:08Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/dosti/": {
+   "checked": "2026-12-11T15:50:03Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/dua/": {
+   "checked": "2026-12-11T15:52:01Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/ilm/": {
+   "checked": "2026-12-11T15:51:02Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/intezar/": {
+   "checked": "2026-12-11T15:51:21Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/islamic/": {
+   "checked": "2026-12-11T15:50:29Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/judai/": {
+   "checked": "2026-12-11T15:51:14Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/jumma/": {
+   "checked": "2026-12-11T15:51:48Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/khuddari/": {
+   "checked": "2026-12-11T15:51:29Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/maa-baap/": {
+   "checked": "2026-12-11T15:50:09Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/mohabbat/": {
+   "checked": "2026-12-11T15:49:50Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/motivational/": {
+   "checked": "2026-12-11T15:50:36Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/10/": {
+   "checked": "2026-12-11T15:48:51Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/11/": {
+   "checked": "2026-12-11T15:48:58Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/12/": {
+   "checked": "2026-12-11T15:49:04Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/13/": {
+   "checked": "2026-12-11T15:49:11Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/14/": {
+   "checked": "2026-12-11T15:49:17Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/15/": {
+   "checked": "2026-12-11T15:49:24Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/2/": {
+   "checked": "2026-12-11T15:48:00Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/3/": {
+   "checked": "2026-12-11T15:48:06Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/4/": {
+   "checked": "2026-12-11T15:48:13Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/5/": {
+   "checked": "2026-12-11T15:48:19Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/6/": {
+   "checked": "2026-12-11T15:48:26Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/7/": {
+   "checked": "2026-12-11T15:48:32Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/8/": {
+   "checked": "2026-12-11T15:48:38Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/page/9/": {
+   "checked": "2026-12-11T15:48:45Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/ramzan-eid/": {
+   "checked": "2026-12-11T15:51:42Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/sabr/": {
+   "checked": "2026-12-11T15:50:49Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/sad/": {
+   "checked": "2026-12-11T15:49:57Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/shukar/": {
+   "checked": "2026-12-11T15:50:55Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/subah-bakhair/": {
+   "checked": "2026-12-11T15:51:55Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/tanhai/": {
+   "checked": "2026-12-11T15:49:44Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/ummeed/": {
+   "checked": "2026-12-11T15:52:08Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/waqt/": {
+   "checked": "2026-12-11T15:50:42Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/watan/": {
+   "checked": "2026-12-11T15:51:35Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/yaad/": {
+   "checked": "2026-12-11T15:49:30Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poetry/zindagi/": {
+   "checked": "2026-12-11T15:50:22Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/poets/": {
+   "checked": "2026-12-11T16:00:23Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/privacy/": {
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz"
+  },
+  "https://sukhandaily.xyz/quotes/": {
+   "checked": "2026-12-11T15:42:48Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/barish/": {
+   "checked": "2026-12-11T15:45:17Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/behan-bhai/": {
+   "checked": "2026-12-11T15:45:56Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/bewafai/": {
+   "checked": "2026-12-11T15:46:48Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/dosti/": {
+   "checked": "2026-12-11T15:45:43Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/dua/": {
+   "checked": "2026-12-11T15:47:40Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/ilm/": {
+   "checked": "2026-12-11T15:46:42Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/intezar/": {
+   "checked": "2026-12-11T15:47:01Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/islamic/": {
+   "checked": "2026-12-11T15:46:09Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/judai/": {
+   "checked": "2026-12-11T15:46:55Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/jumma/": {
+   "checked": "2026-12-11T15:47:27Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/khuddari/": {
+   "checked": "2026-12-11T15:47:08Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/maa-baap/": {
+   "checked": "2026-12-11T15:45:50Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/mohabbat/": {
+   "checked": "2026-12-11T15:45:30Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/motivational/": {
+   "checked": "2026-12-11T15:46:16Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/10/": {
+   "checked": "2026-12-11T15:43:46Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/11/": {
+   "checked": "2026-12-11T15:43:53Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/12/": {
+   "checked": "2026-12-11T15:43:59Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/13/": {
+   "checked": "2026-12-11T15:44:06Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/14/": {
+   "checked": "2026-12-11T15:44:12Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/15/": {
+   "checked": "2026-12-11T15:44:19Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/16/": {
+   "checked": "2026-12-11T15:44:25Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/17/": {
+   "checked": "2026-12-11T15:44:32Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/18/": {
+   "checked": "2026-12-11T15:44:38Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/19/": {
+   "checked": "2026-12-11T15:44:45Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/2/": {
+   "checked": "2026-12-11T15:42:54Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/20/": {
+   "checked": "2026-12-11T15:44:51Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/21/": {
+   "checked": "2026-12-11T15:44:58Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/22/": {
+   "checked": "2026-12-11T15:45:04Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/3/": {
+   "checked": "2026-12-11T15:43:01Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/4/": {
+   "checked": "2026-12-11T15:43:07Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/5/": {
+   "checked": "2026-12-11T15:43:14Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/6/": {
+   "checked": "2026-12-11T15:43:20Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/7/": {
+   "checked": "2026-12-11T15:43:27Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/8/": {
+   "checked": "2026-12-11T15:43:33Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/page/9/": {
+   "checked": "2026-12-11T15:43:40Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/ramzan-eid/": {
+   "checked": "2026-12-11T15:47:21Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/sabr/": {
+   "checked": "2026-12-11T15:46:29Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/sad/": {
+   "checked": "2026-12-11T15:45:37Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/shukar/": {
+   "checked": "2026-12-11T15:46:35Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/subah-bakhair/": {
+   "checked": "2026-12-11T15:47:34Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/tanhai/": {
+   "checked": "2026-12-11T15:45:24Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/ummeed/": {
+   "checked": "2026-12-11T15:47:47Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/waqt/": {
+   "checked": "2026-12-11T15:46:22Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/watan/": {
+   "checked": "2026-12-11T15:47:14Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/yaad/": {
+   "checked": "2026-12-11T15:45:11Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/quotes/zindagi/": {
+   "checked": "2026-12-11T15:46:03Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/stories/": {
+   "checked": "2026-12-11T15:52:14Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/stories/bachon-ki-kahani/": {
+   "checked": "2026-12-11T15:52:34Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/stories/hikmat-ki-baten/": {
+   "checked": "2026-12-11T15:52:53Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/stories/islami-kahaniyan/": {
+   "checked": "2026-12-11T15:52:47Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/stories/page/2/": {
+   "checked": "2026-12-11T15:52:21Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/stories/page/3/": {
+   "checked": "2026-12-11T15:52:27Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/stories/sabaq-amoz-waqiat/": {
+   "checked": "2026-12-11T15:52:40Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/aaina-aur-khirki/": {
+   "checked": "2026-12-11T15:59:24Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-03",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/allah-par-bharosa/": {
+   "checked": "2026-12-11T15:57:53Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/aqalmand-wazeer/": {
+   "checked": "2026-12-11T15:58:39Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-07",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/baarish-mein-chhatri/": {
+   "checked": "2026-12-11T15:53:19Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/bans-ka-beej/": {
+   "checked": "2026-12-11T15:58:52Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-06",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/billi-ke-gale-mein-ghanti/": {
+   "checked": "2026-12-11T15:56:02Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-19",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/boorha-darzi/": {
+   "checked": "2026-12-11T15:56:48Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-15",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/boorhe-kisan-ki-naseehat/": {
+   "checked": "2026-12-11T15:59:05Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-05",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/bus-mein-neki/": {
+   "checked": "2026-12-11T15:57:08Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-14",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/chalak-lomri-aur-angoor/": {
+   "checked": "2026-12-11T15:55:42Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-20",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/cheenti-aur-kabootar/": {
+   "checked": "2026-12-11T15:54:18Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-27",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/chhota-diya-badi-raat/": {
+   "checked": "2026-12-11T15:53:00Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/chhota-sa-soorakh/": {
+   "checked": "2026-12-11T15:58:58Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-05",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/chhoti-si-neki/": {
+   "checked": "2026-12-11T15:55:10Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-23",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/do-beej/": {
+   "checked": "2026-12-11T15:53:58Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/do-musafir-ek-rasta/": {
+   "checked": "2026-12-11T15:54:05Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/dost-ka-saath/": {
+   "checked": "2026-12-11T15:57:14Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-13",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/dukandar-ka-tarazu/": {
+   "checked": "2026-12-11T15:53:26Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/dukandar-ki-imandari/": {
+   "checked": "2026-12-11T15:56:55Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-15",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/gumshuda-batua/": {
+   "checked": "2026-12-11T15:53:32Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/imandar-lakarhara/": {
+   "checked": "2026-12-11T15:54:11Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-27",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/ittehad-mein-barkat/": {
+   "checked": "2026-12-11T15:54:57Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/jhoota-charwaha/": {
+   "checked": "2026-12-11T15:55:55Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-19",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/jhoota-tota/": {
+   "checked": "2026-12-11T15:53:13Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/kachhua-aur-khargosh/": {
+   "checked": "2026-12-11T15:55:23Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-22",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/khamosh-sadqa/": {
+   "checked": "2026-12-11T15:53:45Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/khilaunon-ki-tokri/": {
+   "checked": "2026-12-11T15:53:06Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/kitab-ki-qeemat/": {
+   "checked": "2026-12-11T15:57:01Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-14",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/kunwen-ka-maindak/": {
+   "checked": "2026-12-11T15:59:18Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-04",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/lalchi-kutta/": {
+   "checked": "2026-12-11T15:54:50Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/maa-ki-dua/": {
+   "checked": "2026-12-11T15:54:37Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-25",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/maafi-ki-taqat/": {
+   "checked": "2026-12-11T15:57:21Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-13",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/meherban-hathi/": {
+   "checked": "2026-12-11T15:56:15Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-18",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/mehman-nawazi/": {
+   "checked": "2026-12-11T15:55:03Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-23",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/mehnati-chewti/": {
+   "checked": "2026-12-11T15:56:21Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-17",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/mehnati-kisan-aur-khazana/": {
+   "checked": "2026-12-11T15:54:24Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-26",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/namaz-ki-pabandi/": {
+   "checked": "2026-12-11T15:57:27Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-12",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/nanhi-chiriya-ki-himmat/": {
+   "checked": "2026-12-11T15:56:08Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-18",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/padosi-ka-haq/": {
+   "checked": "2026-12-11T15:58:00Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/padosi-ki-bhook/": {
+   "checked": "2026-12-11T15:53:39Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/pehle-bade-pathar/": {
+   "checked": "2026-12-11T15:59:11Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-04",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/pyasa-kawwa/": {
+   "checked": "2026-12-11T15:55:29Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-21",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/quran-se-mohabbat/": {
+   "checked": "2026-12-11T15:58:19Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-08",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/ramzan-ka-iftar/": {
+   "checked": "2026-12-11T15:58:06Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-09",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/sabr-ka-phal-kisan/": {
+   "checked": "2026-12-11T15:53:52Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/sabr-ka-phal/": {
+   "checked": "2026-12-11T15:54:44Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-25",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/sach-bolne-ka-inam/": {
+   "checked": "2026-12-11T15:54:31Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-26",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/sacha-dost-bandar/": {
+   "checked": "2026-12-11T15:56:28Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-17",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/sacha-tajir/": {
+   "checked": "2026-12-11T15:57:34Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-12",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/sadqe-ki-barkat/": {
+   "checked": "2026-12-11T15:57:40Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-11",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/sher-aur-chuha/": {
+   "checked": "2026-12-11T15:55:36Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-21",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/sunehri-anday-wali-murghi/": {
+   "checked": "2026-12-11T15:55:49Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-20",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/tauba-ka-darwaza/": {
+   "checked": "2026-12-11T15:58:13Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-09",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/teen-chhalniyan/": {
+   "checked": "2026-12-11T15:58:45Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-06",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/toota-hua-ghara/": {
+   "checked": "2026-12-11T15:58:32Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-07",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/toota-hua-khilona/": {
+   "checked": "2026-12-11T15:56:42Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-16",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/ustad-ka-sabaq/": {
+   "checked": "2026-12-11T15:56:35Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-16",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/wade-ki-pasdari/": {
+   "checked": "2026-12-11T15:55:16Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-22",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/walidain-ki-khidmat/": {
+   "checked": "2026-12-11T15:57:47Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-11",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/story/zaban-ki-hifazat/": {
+   "checked": "2026-12-11T15:58:26Z",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": "",
+   "lastmod": "2026-11-08",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz",
+   "verdict": "NEUTRAL"
+  },
+  "https://sukhandaily.xyz/terms/": {
+   "lastmod": "2026-12-10",
+   "new": true,
+   "site": "sc-domain:sukhandaily.xyz"
+  },
+  "https://taperwrap.app/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/11-oz-mug-sublimation-template/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/15-oz-mug-sublimation-template/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/16-oz-glass-can-template/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/20-oz-skinny-tumbler-template/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/20-oz-tapered-tumbler-template/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/24-oz-cold-cup-template/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/30-oz-skinny-tumbler-template/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/40-oz-tumbler-template/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/about/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/contact/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/privacy/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/tapered-tumbler-template/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/terms/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://taperwrap.app/tumbler-template-size-chart/": {
+   "lastmod": "2026-12-11",
+   "new": true,
+   "site": "sc-domain:taperwrap.app"
+  },
+  "https://voxcraft.site/": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/about": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/ai-video-dubbing": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/ai-voice-generator": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/audio-tools-for-youtubers": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/bengali-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/best-free-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/best-hindi-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/best-urdu-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/5-creative-ways-to-use-a-voice-changer-for-content-creation": {
+   "lastmod": "2026-08-20",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/ai-text-to-speech-vs-human-voiceover-which-should-creators-use-in-2026": {
+   "lastmod": "2026-08-20",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/ai-voice-cloning-what-it-is-and-how-to-use-it-responsibly": {
+   "lastmod": "2026-08-20",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/best-free-text-to-speech-tools-in-2026-how-to-actually-judge-them": {
+   "lastmod": "2026-10-10",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/best-free-text-to-speech-tools-in-2026-tested": {
+   "lastmod": "2026-06-22",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/best-hindi-text-to-speech-in-2026-a-practical-shortlist-approach": {
+   "lastmod": "2026-10-17",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/best-urdu-text-to-speech-in-2026-what-to-listen-for": {
+   "lastmod": "2026-10-14",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/can-you-use-ai-generated-music-in-youtube-videos-a-licensing-guide": {
+   "lastmod": "2026-08-20",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/how-ai-voice-cloning-works-and-how-to-use-it-responsibly": {
+   "lastmod": "2026-08-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/how-to-add-urdu-voiceover-to-your-youtube-videos-for-free": {
+   "lastmod": "2026-08-20",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/how-to-convert-hindi-text-to-speech-free-ai-voices-in-2026": {
+   "lastmod": "2026-09-14",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/how-to-create-a-faceless-youtube-voiceover-workflow-no-mic-no-studio": {
+   "lastmod": "2026-06-20",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/how-to-extract-audio-from-a-video-file-no-software-needed": {
+   "lastmod": "2026-08-20",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/how-to-merge-and-trim-audio-clips-without-installing-an-editor": {
+   "lastmod": "2026-08-20",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/how-to-remove-background-noise-from-a-recording-free-no-software-install": {
+   "lastmod": "2026-08-20",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/how-to-transcribe-audio-to-text-for-free-step-by-step-guide": {
+   "lastmod": "2026-08-20",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/how-to-transcribe-urdu-or-hindi-audio-to-text-for-free": {
+   "lastmod": "2026-09-14",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/mp3-vs-wav-vs-flac-which-audio-format-should-you-actually-use": {
+   "lastmod": "2026-08-20",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/multilingual-youtube-voiceover-urdu-hindi-punjabi-and-bengali-in-one-workflow": {
+   "lastmod": "2026-09-14",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/text-to-speech-for-beginners-your-first-ai-voiceover-in-one-sitting": {
+   "lastmod": "2026-10-04",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/voxcraft-vs-elevenlabs-free-tier-a-straight-comparison-for-2026": {
+   "lastmod": "2026-10-07",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/blog/what-is-text-to-speech-a-plain-guide-for-creators": {
+   "lastmod": "2026-10-01",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/contact": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/cookies": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/developers": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/free-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/free-voice-cloning": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/gujarati-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/hindi-speech-to-text": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/hindi-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/how-to-create-youtube-voiceover": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/how-we-test": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/kannada-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/malayalam-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/marathi-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/pricing": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/privacy": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/punjabi-speech-to-text": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/punjabi-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/remove-noise-from-audio": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/studio": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tamil-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/telugu-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/terms": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/text-to-speech-for-beginners": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/text-to-speech-for-youtube": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/text-to-speech-mp3": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/adjust-audio-volume": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/ai-music-generator": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/amr-to-mp3": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/audio-mixer": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/autotune-audio": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/bpm-key-finder": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/change-audio-speed": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/compress-audio": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/convert-audio-format": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/decompress-audio": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/extract-audio-from-video": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/fade-audio": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/loop-audio": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/m4a-to-wav": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/merge-audio-files": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/mkv-to-mp3": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/mov-to-mp3": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/normalize-audio-volume": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/ogg-to-wav": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/opus-to-mp3": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/remove-background-noise": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/remove-hum-from-audio": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/reverse-audio": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/ringtone-maker": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/simple-audio-eq": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/split-audio-by-silence": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/stereo-to-mono": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/tighten-vocal-layers": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/transcribe-audio-to-text": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/trim-cut-audio": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/video-audio-redub": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/voice-changer": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/webm-to-mp3": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/whatsapp-voice-note-to-text": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/tools/wma-to-mp3": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/urdu-speech-to-text": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/urdu-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/video-redub": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/voice-cloning": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/voices": {
+   "lastmod": "",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/voxcraft-vs-elevenlabs": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  },
+  "https://voxcraft.site/what-is-text-to-speech": {
+   "lastmod": "2026-11-24",
+   "new": true,
+   "site": "sc-domain:voxcraft.site"
+  }
+ }
 }
