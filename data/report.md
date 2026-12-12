@@ -1,18 +1,21 @@
-# Indexing report — 2026-12-11T19:23:11Z
+# Indexing report — 2026-12-12T15:57:02Z
 
 | Property | URLs | Indexed | Not indexed | Not yet checked | Checked today |
 |---|---|---|---|---|---|
 | sc-domain:qalamstudio.xyz | 45 | 43 | 2 | 0 | 0 |
-| sc-domain:sukhandaily.xyz | 192 | 3 | 189 | 0 | 7 |
-| sc-domain:taperwrap.app | 15 | 14 | 1 | 0 | 15 |
-| sc-domain:voxcraft.site | 100 | 68 | 32 | 0 | 100 |
+| sc-domain:sukhandaily.xyz | 192 | 3 | 189 | 0 | 0 |
+| sc-domain:taperwrap.app | 21 | 14 | 7 | 0 | 21 |
+| sc-domain:voxcraft.site | 100 | 68 | 32 | 0 | 0 |
 | https://filedesk.site.je/ | 0 | 0 | 0 | 0 | 0 |
 | https://hissabkitab.site.je/ | 0 | 0 | 0 | 0 | 0 |
 | https://tayari.site.je/ | 0 | 0 | 0 | 0 | 0 |
 
 ## IndexNow (Bing, Yandex & others)
 
-IndexNow skipped: no INDEXNOW_KEY secret set.
+- qalamstudio.xyz: key file https://qalamstudio.xyz/a17d6028c40a86da4eb48464410055e2.txt not found — upload it to this site.
+- sukhandaily.xyz: key file https://sukhandaily.xyz/a17d6028c40a86da4eb48464410055e2.txt not found — upload it to this site.
+- taperwrap.app: key file https://taperwrap.app/a17d6028c40a86da4eb48464410055e2.txt not found — upload it to this site.
+- voxcraft.site: 100/100 URLs sent
 
 ## Not indexed on Google — request these manually in Search Console
 
@@ -50,7 +53,15 @@ IndexNow skipped: no INDEXNOW_KEY secret set.
 - https://sukhandaily.xyz/quotes/tanhai/
 - …and 164 more
 
-### sc-domain:taperwrap.app (1)
+### sc-domain:taperwrap.app (7)
+**URL is unknown to Google** — 3
+- https://taperwrap.app/tumbler-mockup-generator/
+- https://taperwrap.app/tumbler-decal-size-placement/
+- https://taperwrap.app/straight-vs-tapered-tumbler-templates/
+**Discovered - currently not indexed** — 3
+- https://taperwrap.app/how-to-measure-a-tumbler/
+- https://taperwrap.app/tumbler-template-seam-overlap-bleed/
+- https://taperwrap.app/how-to-print-tumbler-templates/
 **Crawled - currently not indexed** — 1
 - https://taperwrap.app/tumbler-template-size-chart/
 
