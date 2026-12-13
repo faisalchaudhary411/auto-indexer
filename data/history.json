@@ -42,5 +42,27 @@
    "indexed": 68,
    "not_indexed": 32
   }
+ },
+ "2026-12-13": {
+  "sc-domain:qalamstudio.xyz": {
+   "total": 45,
+   "indexed": 43,
+   "not_indexed": 2
+  },
+  "sc-domain:sukhandaily.xyz": {
+   "total": 192,
+   "indexed": 3,
+   "not_indexed": 189
+  },
+  "sc-domain:taperwrap.app": {
+   "total": 26,
+   "indexed": 18,
+   "not_indexed": 8
+  },
+  "sc-domain:voxcraft.site": {
+   "total": 100,
+   "indexed": 68,
+   "not_indexed": 32
+  }
  }
 }

@@ -1,32 +1,32 @@
 {
- "last_run": "2026-12-12T15:57:02Z",
+ "last_run": "2026-12-13T14:52:26Z",
  "quota": {
   "https://filedesk.site.je/": {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "used": 0
   },
   "https://hissabkitab.site.je/": {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "used": 0
   },
   "https://tayari.site.je/": {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "used": 0
   },
   "sc-domain:qalamstudio.xyz": {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "used": 0
   },
   "sc-domain:sukhandaily.xyz": {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "used": 0
   },
   "sc-domain:taperwrap.app": {
-   "date": "2026-12-12",
-   "used": 21
+   "date": "2026-12-13",
+   "used": 26
   },
   "sc-domain:voxcraft.site": {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "used": 0
   }
  },
@@ -2165,190 +2165,235 @@
    "verdict": "NEUTRAL"
   },
   "https://taperwrap.app/": {
-   "checked": "2026-12-12T15:55:21Z",
+   "checked": "2026-12-13T14:50:08Z",
    "coverage": "Submitted and indexed",
    "last_crawl": "2026-12-11T22:57:39Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/11-oz-mug-sublimation-template/": {
-   "checked": "2026-12-12T15:56:06Z",
+   "checked": "2026-12-13T14:50:52Z",
    "coverage": "Submitted and indexed",
    "last_crawl": "2026-12-11T09:25:46Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/15-oz-mug-sublimation-template/": {
-   "checked": "2026-12-12T15:56:12Z",
+   "checked": "2026-12-13T14:50:59Z",
    "coverage": "Submitted and indexed",
    "last_crawl": "2026-12-11T13:47:21Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/16-oz-glass-can-template/": {
-   "checked": "2026-12-12T15:55:47Z",
+   "checked": "2026-12-13T14:50:33Z",
    "coverage": "Submitted and indexed",
    "last_crawl": "2026-12-11T09:23:23Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/20-oz-skinny-tumbler-template/": {
-   "checked": "2026-12-12T15:55:27Z",
+   "checked": "2026-12-13T14:50:14Z",
    "coverage": "Submitted and indexed",
    "last_crawl": "2026-12-11T17:50:27Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/20-oz-tapered-tumbler-template/": {
-   "checked": "2026-12-12T15:55:34Z",
+   "checked": "2026-12-13T14:50:21Z",
    "coverage": "Submitted and indexed",
    "last_crawl": "2026-12-11T13:36:06Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/24-oz-cold-cup-template/": {
-   "checked": "2026-12-12T15:55:53Z",
+   "checked": "2026-12-13T14:50:40Z",
    "coverage": "Submitted and indexed",
    "last_crawl": "2026-12-11T13:37:54Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/30-oz-skinny-tumbler-template/": {
-   "checked": "2026-12-12T15:55:40Z",
+   "checked": "2026-12-13T14:50:27Z",
    "coverage": "Submitted and indexed",
    "last_crawl": "2026-12-11T09:21:44Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/40-oz-tumbler-template/": {
-   "checked": "2026-12-12T15:56:00Z",
+   "checked": "2026-12-13T14:50:46Z",
    "coverage": "Submitted and indexed",
    "last_crawl": "2026-12-11T09:39:02Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/about/": {
-   "checked": "2026-12-12T15:56:32Z",
+   "checked": "2026-12-13T14:51:56Z",
    "coverage": "Submitted and indexed",
    "last_crawl": "2026-12-11T09:32:20Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/contact/": {
-   "checked": "2026-12-12T15:56:38Z",
+   "checked": "2026-12-13T14:52:03Z",
    "coverage": "Submitted and indexed",
-   "last_crawl": "2026-12-11T10:34:16Z",
-   "lastmod": "2026-12-12",
+   "last_crawl": "2026-12-12T16:03:53Z",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
-  "https://taperwrap.app/how-to-measure-a-tumbler/": {
-   "checked": "2026-12-12T15:54:55Z",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": "",
-   "lastmod": "2026-12-12",
+  "https://taperwrap.app/free-tumbler-templates/": {
+   "checked": "2026-12-13T14:49:36Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-13T04:50:06Z",
+   "lastmod": "2026-12-13",
+   "new": true,
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
+  },
+  "https://taperwrap.app/how-to-design-a-tumbler-wrap/": {
+   "checked": "2026-12-13T14:50:01Z",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-13T03:03:31Z",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "NEUTRAL"
   },
+  "https://taperwrap.app/how-to-measure-a-tumbler/": {
+   "checked": "2026-12-13T14:51:31Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-13T03:04:10Z",
+   "lastmod": "2026-12-13",
+   "new": true,
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
+  },
   "https://taperwrap.app/how-to-print-tumbler-templates/": {
-   "checked": "2026-12-12T15:55:14Z",
-   "coverage": "Discovered - currently not indexed",
+   "checked": "2026-12-13T14:51:50Z",
+   "coverage": "URL is unknown to Google",
    "last_crawl": "",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "NEUTRAL"
   },
   "https://taperwrap.app/privacy/": {
-   "checked": "2026-12-12T15:56:44Z",
+   "checked": "2026-12-13T14:52:09Z",
    "coverage": "Submitted and indexed",
    "last_crawl": "2026-12-11T15:42:48Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/straight-vs-tapered-tumbler-templates/": {
-   "checked": "2026-12-12T15:55:02Z",
-   "coverage": "URL is unknown to Google",
-   "last_crawl": "",
-   "lastmod": "2026-12-12",
+   "checked": "2026-12-13T14:51:37Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-13T03:05:21Z",
+   "lastmod": "2026-12-13",
+   "new": true,
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "PASS"
+  },
+  "https://taperwrap.app/sublimation-tumbler-troubleshooting/": {
+   "checked": "2026-12-13T14:49:48Z",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-13T02:59:38Z",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "NEUTRAL"
   },
   "https://taperwrap.app/tapered-tumbler-template/": {
-   "checked": "2026-12-12T15:56:19Z",
+   "checked": "2026-12-13T14:51:05Z",
    "coverage": "Submitted and indexed",
    "last_crawl": "2026-12-12T15:19:48Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/terms/": {
-   "checked": "2026-12-12T15:56:51Z",
+   "checked": "2026-12-13T14:52:16Z",
    "coverage": "Submitted and indexed",
-   "last_crawl": "2026-12-11T18:27:05Z",
-   "lastmod": "2026-12-12",
+   "last_crawl": "2026-12-13T03:02:36Z",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "PASS"
   },
   "https://taperwrap.app/tumbler-decal-size-placement/": {
-   "checked": "2026-12-12T15:54:49Z",
-   "coverage": "URL is unknown to Google",
-   "last_crawl": "",
-   "lastmod": "2026-12-12",
+   "checked": "2026-12-13T14:51:24Z",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-13T03:03:31Z",
+   "lastmod": "2026-12-13",
+   "new": true,
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "NEUTRAL"
+  },
+  "https://taperwrap.app/tumbler-design-resolution-dpi/": {
+   "checked": "2026-12-13T14:49:55Z",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-13T03:02:36Z",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "NEUTRAL"
   },
   "https://taperwrap.app/tumbler-mockup-generator/": {
-   "checked": "2026-12-12T15:54:43Z",
-   "coverage": "URL is unknown to Google",
-   "last_crawl": "",
-   "lastmod": "2026-12-12",
+   "checked": "2026-12-13T14:51:18Z",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-12-13T03:05:05Z",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
-   "verdict": "NEUTRAL"
+   "verdict": "PASS"
   },
   "https://taperwrap.app/tumbler-template-seam-overlap-bleed/": {
-   "checked": "2026-12-12T15:55:08Z",
+   "checked": "2026-12-13T14:51:44Z",
    "coverage": "Discovered - currently not indexed",
    "last_crawl": "",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "NEUTRAL"
   },
   "https://taperwrap.app/tumbler-template-size-chart/": {
-   "checked": "2026-12-12T15:56:25Z",
+   "checked": "2026-12-13T14:51:11Z",
    "coverage": "Crawled - currently not indexed",
    "last_crawl": "2026-12-11T09:24:33Z",
-   "lastmod": "2026-12-12",
+   "lastmod": "2026-12-13",
+   "new": true,
+   "site": "sc-domain:taperwrap.app",
+   "verdict": "NEUTRAL"
+  },
+  "https://taperwrap.app/uv-dtf-vs-sublimation-tumblers/": {
+   "checked": "2026-12-13T14:49:42Z",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-13T03:00:50Z",
+   "lastmod": "2026-12-13",
    "new": true,
    "site": "sc-domain:taperwrap.app",
    "verdict": "NEUTRAL"
