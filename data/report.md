@@ -1,10 +1,10 @@
-# Indexing report — 2026-12-13T14:52:26Z
+# Indexing report — 2026-12-13T17:13:21Z
 
 | Property | URLs | Indexed | Not indexed | Not yet checked | Checked today |
 |---|---|---|---|---|---|
 | sc-domain:qalamstudio.xyz | 45 | 43 | 2 | 0 | 0 |
 | sc-domain:sukhandaily.xyz | 192 | 3 | 189 | 0 | 0 |
-| sc-domain:taperwrap.app | 26 | 18 | 8 | 0 | 26 |
+| sc-domain:taperwrap.app | 29 | 18 | 11 | 0 | 3 |
 | sc-domain:voxcraft.site | 100 | 68 | 32 | 0 | 0 |
 | https://filedesk.site.je/ | 0 | 0 | 0 | 0 | 0 |
 | https://hissabkitab.site.je/ | 0 | 0 | 0 | 0 | 0 |
@@ -52,7 +52,7 @@
 - https://sukhandaily.xyz/quotes/tanhai/
 - …and 164 more
 
-### sc-domain:taperwrap.app (8)
+### sc-domain:taperwrap.app (11)
 **Crawled - currently not indexed** — 6
 - https://taperwrap.app/tumbler-template-size-chart/
 - https://taperwrap.app/tumbler-decal-size-placement/
@@ -60,10 +60,13 @@
 - https://taperwrap.app/sublimation-tumbler-troubleshooting/
 - https://taperwrap.app/tumbler-design-resolution-dpi/
 - https://taperwrap.app/how-to-design-a-tumbler-wrap/
+**URL is unknown to Google** — 4
+- https://taperwrap.app/how-to-print-tumbler-templates/
+- https://taperwrap.app/warp-svg-cut-file-tapered-tumbler/
+- https://taperwrap.app/seamless-tumbler-wrap-pattern/
+- https://taperwrap.app/personalized-name-tumbler-designs/
 **Discovered - currently not indexed** — 1
 - https://taperwrap.app/tumbler-template-seam-overlap-bleed/
-**URL is unknown to Google** — 1
-- https://taperwrap.app/how-to-print-tumbler-templates/
 
 ### sc-domain:voxcraft.site (32)
 **Discovered - currently not indexed** — 25
