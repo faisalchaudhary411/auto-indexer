@@ -1,10 +1,10 @@
-# Indexing report — 2026-12-13T17:13:21Z
+# Indexing report — 2026-12-14T16:30:18Z
 
 | Property | URLs | Indexed | Not indexed | Not yet checked | Checked today |
 |---|---|---|---|---|---|
-| sc-domain:qalamstudio.xyz | 45 | 43 | 2 | 0 | 0 |
-| sc-domain:sukhandaily.xyz | 192 | 3 | 189 | 0 | 0 |
-| sc-domain:taperwrap.app | 29 | 18 | 11 | 0 | 3 |
+| sc-domain:qalamstudio.xyz | 45 | 43 | 2 | 0 | 2 |
+| sc-domain:sukhandaily.xyz | 192 | 60 | 132 | 0 | 183 |
+| sc-domain:taperwrap.app | 29 | 25 | 4 | 0 | 29 |
 | sc-domain:voxcraft.site | 100 | 68 | 32 | 0 | 0 |
 | https://filedesk.site.je/ | 0 | 0 | 0 | 0 | 0 |
 | https://hissabkitab.site.je/ | 0 | 0 | 0 | 0 | 0 |
@@ -23,14 +23,10 @@
 - https://qalamstudio.xyz/blog/post_024
 - https://qalamstudio.xyz/blog/post_027
 
-### sc-domain:sukhandaily.xyz (189)
-**URL is unknown to Google** — 189
-- https://sukhandaily.xyz/quotes/
-- https://sukhandaily.xyz/quotes/page/2/
+### sc-domain:sukhandaily.xyz (132)
+**URL is unknown to Google** — 132
 - https://sukhandaily.xyz/quotes/page/3/
 - https://sukhandaily.xyz/quotes/page/4/
-- https://sukhandaily.xyz/quotes/page/5/
-- https://sukhandaily.xyz/quotes/page/6/
 - https://sukhandaily.xyz/quotes/page/7/
 - https://sukhandaily.xyz/quotes/page/8/
 - https://sukhandaily.xyz/quotes/page/9/
@@ -38,35 +34,30 @@
 - https://sukhandaily.xyz/quotes/page/11/
 - https://sukhandaily.xyz/quotes/page/12/
 - https://sukhandaily.xyz/quotes/page/13/
-- https://sukhandaily.xyz/quotes/page/14/
 - https://sukhandaily.xyz/quotes/page/15/
 - https://sukhandaily.xyz/quotes/page/16/
 - https://sukhandaily.xyz/quotes/page/17/
 - https://sukhandaily.xyz/quotes/page/18/
 - https://sukhandaily.xyz/quotes/page/19/
-- https://sukhandaily.xyz/quotes/page/20/
 - https://sukhandaily.xyz/quotes/page/21/
 - https://sukhandaily.xyz/quotes/page/22/
-- https://sukhandaily.xyz/quotes/yaad/
-- https://sukhandaily.xyz/quotes/barish/
-- https://sukhandaily.xyz/quotes/tanhai/
-- …and 164 more
+- https://sukhandaily.xyz/quotes/dosti/
+- https://sukhandaily.xyz/quotes/zindagi/
+- https://sukhandaily.xyz/quotes/motivational/
+- https://sukhandaily.xyz/quotes/waqt/
+- https://sukhandaily.xyz/quotes/sabr/
+- https://sukhandaily.xyz/quotes/ilm/
+- https://sukhandaily.xyz/quotes/judai/
+- https://sukhandaily.xyz/quotes/ramzan-eid/
+- https://sukhandaily.xyz/poetry/page/2/
+- …and 107 more
 
-### sc-domain:taperwrap.app (11)
-**Crawled - currently not indexed** — 6
+### sc-domain:taperwrap.app (4)
+**Crawled - currently not indexed** — 4
 - https://taperwrap.app/tumbler-template-size-chart/
 - https://taperwrap.app/tumbler-decal-size-placement/
-- https://taperwrap.app/uv-dtf-vs-sublimation-tumblers/
 - https://taperwrap.app/sublimation-tumbler-troubleshooting/
-- https://taperwrap.app/tumbler-design-resolution-dpi/
 - https://taperwrap.app/how-to-design-a-tumbler-wrap/
-**URL is unknown to Google** — 4
-- https://taperwrap.app/how-to-print-tumbler-templates/
-- https://taperwrap.app/warp-svg-cut-file-tapered-tumbler/
-- https://taperwrap.app/seamless-tumbler-wrap-pattern/
-- https://taperwrap.app/personalized-name-tumbler-designs/
-**Discovered - currently not indexed** — 1
-- https://taperwrap.app/tumbler-template-seam-overlap-bleed/
 
 ### sc-domain:voxcraft.site (32)
 **Discovered - currently not indexed** — 25
