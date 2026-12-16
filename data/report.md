@@ -1,11 +1,11 @@
-# Indexing report — 2026-12-15T20:48:50Z
+# Indexing report — 2026-12-16T12:54:26Z
 
 | Property | URLs | Indexed | Not indexed | Not yet checked | Checked today |
 |---|---|---|---|---|---|
 | sc-domain:qalamstudio.xyz | 45 | 43 | 2 | 0 | 0 |
-| sc-domain:sukhandaily.xyz | 192 | 64 | 128 | 0 | 6 |
+| sc-domain:sukhandaily.xyz | 192 | 64 | 128 | 0 | 82 |
 | sc-domain:taperwrap.app | 29 | 25 | 4 | 0 | 0 |
-| sc-domain:voxcraft.site | 100 | 68 | 32 | 0 | 32 |
+| sc-domain:voxcraft.site | 100 | 68 | 32 | 0 | 0 |
 | https://filedesk.site.je/ | 0 | 0 | 0 | 0 | 0 |
 | https://hissabkitab.site.je/ | 0 | 0 | 0 | 0 | 0 |
 | https://tayari.site.je/ | 0 | 0 | 0 | 0 | 0 |
