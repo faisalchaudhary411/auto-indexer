@@ -1,10 +1,10 @@
-# Indexing report — 2026-12-16T12:54:26Z
+# Indexing report — 2026-12-17T07:55:41Z
 
 | Property | URLs | Indexed | Not indexed | Not yet checked | Checked today |
 |---|---|---|---|---|---|
 | sc-domain:qalamstudio.xyz | 45 | 43 | 2 | 0 | 0 |
-| sc-domain:sukhandaily.xyz | 192 | 64 | 128 | 0 | 82 |
-| sc-domain:taperwrap.app | 29 | 25 | 4 | 0 | 0 |
+| sc-domain:sukhandaily.xyz | 200 | 59 | 141 | 0 | 136 |
+| sc-domain:taperwrap.app | 30 | 26 | 4 | 0 | 30 |
 | sc-domain:voxcraft.site | 100 | 68 | 32 | 0 | 0 |
 | https://filedesk.site.je/ | 0 | 0 | 0 | 0 | 0 |
 | https://hissabkitab.site.je/ | 0 | 0 | 0 | 0 | 0 |
@@ -23,8 +23,8 @@
 - https://qalamstudio.xyz/blog/post_024
 - https://qalamstudio.xyz/blog/post_027
 
-### sc-domain:sukhandaily.xyz (128)
-**URL is unknown to Google** — 128
+### sc-domain:sukhandaily.xyz (141)
+**URL is unknown to Google** — 136
 - https://sukhandaily.xyz/quotes/page/3/
 - https://sukhandaily.xyz/quotes/page/4/
 - https://sukhandaily.xyz/quotes/page/7/
@@ -41,16 +41,22 @@
 - https://sukhandaily.xyz/quotes/page/19/
 - https://sukhandaily.xyz/quotes/page/21/
 - https://sukhandaily.xyz/quotes/page/22/
+- https://sukhandaily.xyz/quotes/page/23/
+- https://sukhandaily.xyz/quotes/page/24/
+- https://sukhandaily.xyz/quotes/page/25/
+- https://sukhandaily.xyz/quotes/page/26/
+- https://sukhandaily.xyz/quotes/page/27/
+- https://sukhandaily.xyz/quotes/page/28/
 - https://sukhandaily.xyz/quotes/dosti/
 - https://sukhandaily.xyz/quotes/zindagi/
 - https://sukhandaily.xyz/quotes/motivational/
-- https://sukhandaily.xyz/quotes/waqt/
-- https://sukhandaily.xyz/quotes/sabr/
-- https://sukhandaily.xyz/quotes/ilm/
-- https://sukhandaily.xyz/quotes/judai/
-- https://sukhandaily.xyz/quotes/ramzan-eid/
-- https://sukhandaily.xyz/poetry/page/2/
-- …and 103 more
+- …and 111 more
+**Crawled - currently not indexed** — 5
+- https://sukhandaily.xyz/quotes/
+- https://sukhandaily.xyz/quotes/yaad/
+- https://sukhandaily.xyz/quotes/tanhai/
+- https://sukhandaily.xyz/quotes/shukar/
+- https://sukhandaily.xyz/quotes/bewafai/
 
 ### sc-domain:taperwrap.app (4)
 **Crawled - currently not indexed** — 4
